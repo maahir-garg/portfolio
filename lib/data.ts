@@ -366,7 +366,7 @@ export const DATA: {
       dates: "Oct 2026 – Nov 2026",
       active: false,
       description:
-        "A CS3216 final project built by four of us. The idea was that a photo of whatever was in front of you would become a language lesson about the things in it.",
+        "A CS3216 final project built by four of us. You upload a photo of whatever is in front of you and it becomes a language lesson about the things in it.",
       notes:
         "The models and their evals were my teammates' work. Mine was mostly the part where other people show up: saved friends who could send each other photo challenges, and I-Spy chats that persisted instead of vanishing when the game ended. I also did the unglamorous upload work, stripping location and camera metadata from photos before we stored them and making sure a retried upload never stored the photo twice. The course is over, but the live beta is still up, and you can try a lesson without signing up.",
       evidence: [
