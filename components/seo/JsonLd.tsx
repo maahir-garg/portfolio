@@ -38,18 +38,8 @@ export function JsonLd() {
       DATA.contact.social.LinkedIn.url,
       "https://leetcode.com/u/maahir_garg/",
     ],
-    jobTitle: "AI Engineer",
-    worksFor: {
-      "@type": "Organization",
-      name: "AI Centre for Educational Technologies (AICET), National University of Singapore",
-      url: "https://aicet.comp.nus.edu.sg",
-    },
-    hasOccupation: {
-      "@type": "Occupation",
-      name: "AI Engineer",
-      occupationLocation: { "@type": "City", name: "Singapore" },
-      skills: "Agentic LLMs, model optimisation, statistical validation, LLM evaluation, tracing, data engineering, quantitative finance",
-    },
+    // No jobTitle, worksFor or hasOccupation: the AICET internship ended on
+    // 4 Dec 2026 and there is no current employer to assert.
     // Current student (2023–2027), so memberOf rather than alumniOf.
     // alumniOf asserts a *completed* affiliation and would contradict the
     // visible copy ("I study ... at NUS"). Flip to alumniOf after graduation.
@@ -87,7 +77,7 @@ export function JsonLd() {
     description: DATA.summary,
     seeks: {
       "@type": "Demand",
-      name: "AI engineering and quantitative software roles",
+      name: "Graduate roles from May 2027 in AI and ML engineering, quantitative development and software engineering",
     },
   };
 

@@ -99,7 +99,7 @@ export function Hero() {
             className="mt-8 max-w-[55ch] text-[color:var(--color-ink-dim)]"
             style={{ fontSize: "var(--step-1)", lineHeight: 1.6 }}
           >
-            I&apos;m Maahir. The day job is a cheating-detection study at{" "}
+            I&apos;m Maahir. I just wrapped up a cheating-detection study at{" "}
             <a
               href="https://aicet.comp.nus.edu.sg/projects/"
               target="_blank"
@@ -108,8 +108,8 @@ export function Hero() {
             >
               AICET&apos;s Team Koditsu
             </a>
-            , and before that I built agentic tooling at GIC. I also teach
-            algorithms at{" "}
+            , and before that I built agentic tooling at GIC. Most semesters
+            I also teach at{" "}
             <a
               href="https://nus.edu.sg"
               target="_blank"

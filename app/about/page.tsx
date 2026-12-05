@@ -8,7 +8,7 @@ import { absoluteUrl, ogImage } from "@/lib/site";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 const description =
-  "About Maahir Garg, AI Engineer at AICET's Team Koditsu, former GIC AI Engineer, and Computer Science and Quantitative Finance student at NUS.";
+  "About Maahir Garg, a final-year Computer Science and Quantitative Finance student at NUS who has worked as an AI Engineer at AICET and GIC.";
 
 const images = ogImage("about", "The longer version. About Maahir Garg.");
 

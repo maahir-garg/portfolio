@@ -14,8 +14,8 @@ export const SITE = {
   name: "Maahir Garg",
   shortName: "Maahir Garg",
   fullName: "Maahir Garg",
-  jobTitle: "AI Engineer",
-  longJobTitle: "AI Engineer · Computer Science & Quantitative Finance",
+  jobTitle: "Computer Science and Quantitative Finance student",
+  longJobTitle: "Computer Science & Quantitative Finance · NUS",
   locality: "Singapore",
   country: "SG",
   baseUrl: "https://maahir-garg.vercel.app",
@@ -23,7 +23,7 @@ export const SITE = {
   // ISO date used as default lastModified across the site. Bumped manually
   // when content meaningfully changes so Google sees a real freshness signal
   // instead of a build-time `new Date()` that thrashes every deploy.
-  lastModified: "2026-11-10",
+  lastModified: "2026-12-05",
   // Site launch date (first commit / first deploy). Used as ProfilePage
   // dateCreated is one of Google's two recommended date properties there.
   dateCreated: "2026-01-19",
