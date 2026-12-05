@@ -224,6 +224,30 @@ html.js-active .pen-mark.pen-resetting .pen-nib {
   font-size: 0.44em;
   transform-origin: left top;
 }
+/* inline: the correction follows the struck words in the sentence itself.
+   It is in normal flow, so its space is reserved by layout, and it may wrap
+   onto the next line on narrow screens like any other words. */
+/* the wrapper stays inline so the line can break between the struck words
+   and the correction, instead of the whole mark dropping to a new line */
+.pen-mark.pen-strike-inline {
+  display: inline;
+}
+.pen-strike-inline .pen-strike-target {
+  position: relative;
+  display: inline-block;
+}
+.pen-strike-inline .pen-correction-wrap {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: baseline;
+  transform-origin: left bottom;
+}
+.pen-strike-inline .pen-correction {
+  white-space: normal;
+  font-size: 0.86em;
+  line-height: 1.05;
+}
 html.js-active .pen-mark.pen-in .pen-correction {
   clip-path: inset(0 0% 0 0);
   transition: clip-path var(--pen-write-duration) var(--pen-ease) var(--pen-write-delay);
