@@ -41,7 +41,7 @@ export function absoluteUrl(path: string = "/"): string {
  * preview image by its URL, so without a new query string they keep showing
  * the old card for weeks.
  */
-export const OG_VERSION = "2026-11-10";
+export const OG_VERSION = "2026-12-05";
 
 /**
  * Share-card image for a page: `ogImage("about", ...)` points at
@@ -65,7 +65,7 @@ export function ogImage(name: string, alt: string) {
 /** The home-page card, also the fallback for the root layout. */
 export const OG_IMAGE = ogImage(
   "home",
-  'The words "I play blitz chess well", with "well" struck out in red pen and corrected to "fast", beside a photo of Maahir Garg.',
+  "Maahir Garg, Computer Science and Quantitative Finance at NUS, beside a photo of him.",
 );
 
 /**

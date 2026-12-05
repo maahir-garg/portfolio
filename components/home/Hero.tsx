@@ -74,24 +74,24 @@ export function Hero() {
         {/* Statement */}
         <div className="order-1 md:col-span-7">
           <h1
-            className="cursor-pointer text-[color:var(--color-ink)] pb-[1.05em] select-none md:pb-[1em]"
+            className="cursor-pointer text-[color:var(--color-ink)] select-none"
             style={{ fontSize: "var(--step-5)", lineHeight: 1.05, letterSpacing: "-0.015em" }}
             onClick={() => setPlayToken((t) => t + 1)}
             title="Tap to re-mark"
           >
-            I play blitz chess{" "}
+            I have{" "}
             <PenStrike
               seed={0}
-              placement="below"
-              correction="fast"
+              placement="inline"
+              correction="too many hobbies."
               trigger="load"
               play={playToken}
               delay={120}
               duration={350}
               writeDelay={420}
-              writeDuration={500}
+              writeDuration={650}
             >
-              well.
+              a hobby.
             </PenStrike>
           </h1>
 

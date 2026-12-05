@@ -27,6 +27,15 @@
   .foot b { font-weight: 500; color: var(--ink); }
 
   /* home */
+  .home { padding: 0 72px 0 84px; }
+  .home .home-body { height: 630px; gap: 48px; }
+  .home-text { flex: 1; }
+  .name { font-weight: 500; font-size: 118px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+  .name-mark { display: block; width: 330px; height: 26px; margin-top: -16px; overflow: visible; }
+  .name-mark path { fill: none; stroke: var(--mark); stroke-width: 7; stroke-linecap: round; }
+  .who { margin-top: 26px; font-size: 40px; line-height: 1.25; color: var(--dim); max-width: 560px; }
+  .url { margin-top: 30px; font-size: 30px; font-style: italic; color: var(--mark); }
+  .home .desk { width: 352px; height: 440px; margin-right: 0; }
   .home-body { display: flex; align-items: center; gap: 56px; flex: 1; }
   .home h1 { font-weight: 400; font-size: 112px; line-height: 1.04; letter-spacing: -0.015em; flex: 1; padding-bottom: 60px; }
   .strike { position: relative; display: inline-block; white-space: nowrap; }
@@ -54,18 +63,19 @@
   const foot = '<div class="foot"><b>Maahir Garg</b><span>maahir-garg.vercel.app</span></div>';
   const root = document.getElementById("root");
   if (q.get("kind") === "home") {
+    // Name-first card: this is what LinkedIn, WhatsApp and iMessage show
+    // when someone shares the home page, so it has to read at thumbnail size.
     root.innerHTML = `
       <div class="card home">
         <div class="home-body">
-          <h1>I play blitz chess
-            <span class="strike">well.
-              <svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 24 C 40 12, 82 30, 124 18 S 176 14, 197 20" vector-effect="non-scaling-stroke"/></svg>
-              <span class="fix">fast</span>
-            </span>
-          </h1>
+          <div class="home-text">
+            <h1 class="name">Maahir Garg</h1>
+            <svg class="name-mark" viewBox="0 0 260 22" aria-hidden="true"><path d="M3 12 C 50 4, 96 18, 140 9 S 220 6, 257 12"/></svg>
+            <p class="who">Computer Science and Quantitative Finance at NUS</p>
+            <p class="url">maahir-garg.vercel.app</p>
+          </div>
           <div class="desk"><div class="under"></div><img src="${esc(q.get("photo") || "")}" alt=""></div>
         </div>
-        ${foot}
       </div>`;
   } else {
     const title = q.get("title") || "";

@@ -417,8 +417,12 @@ export const PenStrike = forwardRef<
   PenBaseProps & {
     children: ReactNode;
     correction: string;
-    /** "below" suits big display type, where a correction above would collide with the previous line. */
-    placement?: "above" | "below";
+    /**
+     * "below" suits big display type, where a correction above would collide
+     * with the previous line. "inline" writes the correction right after the
+     * struck words, in the flow of the sentence, so it wraps like text.
+     */
+    placement?: "above" | "below" | "inline";
     writeDelay?: number;
     writeDuration?: number;
   }
@@ -462,15 +466,34 @@ export const PenStrike = forwardRef<
       style={style2}
       {...bind}
     >
-      <span ref={contentRef} className="pen-mark-content">{children}</span>
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 120 10"
-        preserveAspectRatio="none"
-        className="pen-mark-svg pen-mark-svg-strike"
-      >
-        <InkPass d={d} />
-      </svg>
+      {placement === "inline" ? (
+        // Inline corrections sit inside this span too, so the strike gets its
+        // own positioned box sized to the struck words only.
+        <span className="pen-strike-target">
+          <span ref={contentRef} className="pen-mark-content">{children}</span>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 120 10"
+            preserveAspectRatio="none"
+            className="pen-mark-svg pen-mark-svg-strike"
+          >
+            <InkPass d={d} />
+          </svg>
+        </span>
+      ) : (
+        <>
+          <span ref={contentRef} className="pen-mark-content">{children}</span>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 120 10"
+            preserveAspectRatio="none"
+            className="pen-mark-svg pen-mark-svg-strike"
+          >
+            <InkPass d={d} />
+          </svg>
+        </>
+      )}
+      {placement === "inline" ? " " : null}
       <span className="pen-correction-wrap" style={style}>
         <span className="pen-correction italic-serif">
           <span className="sr-only">correction: </span>
