@@ -35,30 +35,34 @@ export type Project = {
 };
 
 export const NOW = {
-  updated: "10 Nov 2026",
+  updated: "5 Dec 2026",
   heroStatus:
-    "researching cheating-risk signals at AICET, teaching CS3230 and CS3263, and building Trader's Edge with my FYP partner",
+    "on winter break, building Trader's Edge with my FYP partner, and back as a TA next semester",
   sections: [
     {
       label: "Building",
       items: [
         {
           primary: "Trader's Edge",
-          secondary: "the FYP, a game that teaches trading; deployed, not yet tried on real students",
-        },
-        {
-          primary: "Linguini",
-          secondary: "the CS3216 final project, on the STePS floor on 11 Nov",
-        },
-        {
-          primary: "AICET",
-          secondary: "the Keytrace study, ongoing",
+          secondary: "the FYP, carrying on over the break; deployed, not yet tried on real students",
         },
       ],
     },
     {
       label: "Just wrapped",
       items: [
+        {
+          primary: "AICET",
+          secondary: "the Keytrace study at Team Koditsu, finished on 4 Dec",
+        },
+        {
+          primary: "CS3230 and CS3263",
+          secondary: "the teaching semester is over, marking included",
+        },
+        {
+          primary: "Linguini",
+          secondary: "the CS3216 final project; the course is done, the beta is still up",
+        },
         {
           primary: "PGPals",
           secondary:
@@ -67,10 +71,9 @@ export const NOW = {
       ],
     },
     {
-      label: "Teaching",
+      label: "Next semester",
       items: [
-        { primary: "CS3230", secondary: "Design and Analysis of Algorithms" },
-        { primary: "CS3263", secondary: "Foundations of Artificial Intelligence" },
+        { primary: "Teaching", secondary: "back as a TA in January" },
       ],
     },
     {
@@ -94,10 +97,10 @@ export const NOW = {
 } as const;
 
 export const ABOUT_PARAGRAPHS = [
-  "I'm Maahir. I'm finishing a Computer Science and Quantitative Finance degree at NUS, and I spend most of my week at AICET trying to catch cheating in coding assessments without accusing someone who didn't cheat. A wrong flag costs more than a miss, so a flag only ever goes to a person for review. I built the first codebase for comparing detectors, and now I'm testing whether a small decision tree over the signals the existing rule already sees can do better than the rule, scored on candidates it never trained on.",
+  "I'm Maahir. I'm finishing a Computer Science and Quantitative Finance degree at NUS. Until December I was at AICET, working out whether the way candidates type and edit code can give away cheating in online coding assessments, without accusing someone who didn't cheat. A wrong flag costs more than a miss, so a flag only ever goes to a person for review. A neural sequence model lost to a plain random forest early on, so most of the work went into better features instead, and the small decision tree I ended with caught far more cheaters than the production rule on candidates it never trained on, with no false alarms.",
   "Before that I was at GIC, building AI tooling for an eleven-person team in a classified-data environment, the kind of place where you can't just point Copilot at a problem. The part I cared about most was the guardrails: checks on every action an agent takes, so nobody downstream has to trust it blindly. A separate pipeline turned hunting for audit evidence across Snowflake and SharePoint into something close to instant.",
   "In the second half of 2025 I worked at Interactive 3D Lab, in collaboration with Apple, on hand and eye tracking for stroke rehabilitation. I built the visionOS side, the spatial interface and real-time tracking, plus the iPhone companion app. It was tested with real clinicians and real patients, which is the part I'm most careful about describing properly. A paper is in preparation and a patent application is in progress.",
-  "I also teach. This semester I'm a TA for CS3230, the algorithms course I took as a student, and CS3263, Foundations of AI. Marking algorithm proofs with a red pen is where this site's red pen comes from. I'm also a Residential Assistant at Prince George's Park, and this September I built and ran PGPals, the platform for our residence's Emerald Challenge. Ninety-six teams played, and when it closed there was nothing left waiting in the review queue.",
+  "I also teach. This past semester I was a TA for CS3230, the algorithms course I took as a student, and CS3263, Foundations of AI, and I'll be back as a TA next semester. Marking algorithm proofs with a red pen is where this site's red pen comes from. I'm also a Residential Assistant at Prince George's Park, and in September I built and ran PGPals, the platform for our residence's Emerald Challenge. Ninety-six teams played, and when it closed there was nothing left waiting in the review queue.",
   "Away from a keyboard: a camera goes most places with me, I play blitz chess faster than I should, badminton and drums fill the rest of the week, and I have strong opinions about Formula 1 pit-stop calls made from my couch.",
 ] as const;
 
@@ -136,9 +139,9 @@ export const DATA: {
   location: "Singapore",
   locationLink: "https://www.google.com/maps/place/singapore",
   description:
-    "AI Engineer at AICET's Team Koditsu, NUS Computer Science and Quantitative Finance student, and former GIC AI Engineer.",
+    "Final-year Computer Science and Quantitative Finance student at NUS who has worked as an AI Engineer at AICET's Team Koditsu and at GIC.",
   summary:
-    "Maahir Garg studies Computer Science and Quantitative Finance at NUS and works as an AI Engineer with AICET's Team Koditsu, where he tests whether editing behaviour can flag likely cheating in coding assessments. He previously built agentic AI tooling at GIC and teaches Algorithms and Foundations of AI at NUS.",
+    "Maahir Garg is a final-year Computer Science and Quantitative Finance student at NUS. From August to December 2026 he was an AI Engineer with AICET's Team Koditsu, where he studied whether the way candidates type and edit code can flag likely cheating in coding assessments. Before that he built agentic AI tooling at GIC, and he has taught Algorithms and Foundations of AI at NUS as a teaching assistant.",
   avatarUrl: "/me.jpg",
   skills: {
     Languages: ["Python", "Java", "C/C++", "JavaScript/TypeScript", "Swift", "R", "SQL", "Bash", "LaTeX"],
@@ -171,22 +174,20 @@ export const DATA: {
       href: "https://aicet.comp.nus.edu.sg/projects/",
       location: "Singapore",
       title: "AI Engineer",
-      dates: "Aug 2026 – Present",
-      current: true,
+      dates: "Aug 2026 – Dec 2026",
       featured: true,
       description:
-        "Trying to catch cheating in coding assessments without accusing anyone innocent, which turns out to be a statistics problem more than an engineering one. I built the first codebase for comparing detectors. Now I'm training a small decision tree on the signals the production rule already uses and scoring both on candidates held out from training.",
+        "I spent the internship trying to catch cheating in online coding assessments from the way candidates type and edit code, without accusing anyone innocent. It turned out to be a statistics problem more than an engineering one. I built the research pipeline, and the small decision tree I ended up with raised recall on held-out attempts from 52% to 78% at zero false alarms, compared with the production rule.",
     },
     {
       company: "NUS, School of Computing",
       href: "https://www.comp.nus.edu.sg",
       location: "Singapore",
       title: "Undergraduate Teaching Assistant",
-      dates: "Aug 2024 – Dec 2025; Aug 2026 – Present",
-      current: true,
+      dates: "Aug 2024 – Dec 2025; Aug 2026 – Dec 2026",
       featured: true,
       description:
-        "Teaching CS3230, the algorithms course I took myself as a student, and CS3263, foundations of AI. Four semesters in, students rate the teaching 4.8 out of 5, and it got me onto the NUS Honour List of Student Tutors.",
+        "Most recently CS3230, the algorithms course I took myself as a student, and CS3263, foundations of AI. Across four semesters students rated the teaching 4.8 out of 5, and it got me onto the NUS Honour List of Student Tutors. I'll be back as a TA next semester.",
     },
     {
       company: "NUS",
@@ -283,7 +284,7 @@ export const DATA: {
         "Minor in Data Engineering",
         "Specialisations in Artificial Intelligence with Distinction, Database Systems, and Computer Networks",
         "GPA 4.71/5.00",
-        "Currently enrolled in CS3216 Software Product Engineering for Digital Markets and IT2900 Technical Management and Leadership",
+        "Took CS3216 Software Product Engineering for Digital Markets and IT2900 Technical Management and Leadership in Aug–Dec 2026",
       ],
     },
   ],
@@ -362,16 +363,16 @@ export const DATA: {
       title: "Linguini",
       slug: "linguini",
       href: "https://www.learnwithlinguini.com",
-      dates: "Oct 2026 – Present",
-      active: true,
+      dates: "Oct 2026 – Nov 2026",
+      active: false,
       description:
         "A CS3216 final project built by four of us. You upload a photo of whatever is in front of you and it becomes a language lesson about the things in it.",
       notes:
-        "The models and their evals are my teammates' work. Mine is mostly the part where other people show up: saved friends who can send each other photo challenges, and I-Spy chats that persist instead of vanishing when the game ends. I also did the unglamorous upload work, stripping location and camera metadata from photos before we keep them and making sure a retried upload doesn't store the photo twice. It's a live beta, and you can try a lesson without signing up.",
+        "The models and their evals were my teammates' work. Mine was mostly the part where other people show up: saved friends who could send each other photo challenges, and I-Spy chats that persisted instead of vanishing when the game ended. I also did the unglamorous upload work, stripping location and camera metadata from photos before we stored them and making sure a retried upload never stored the photo twice. The course is over, but the live beta is still up, and you can try a lesson without signing up.",
       evidence: [
         { label: "Product", body: "Objects detected in a learner's photo become vocabulary, grammar and I-Spy exercises in Spanish, French, German or Korean." },
         { label: "My part", body: "Saved friends, asynchronous photo challenges, persistent private I-Spy chats (API and UI), missions and daily standings, the no-sign-up guest demo, EXIF stripping, and upload-retry deduplication." },
-        { label: "Team", body: "Four-person CS3216 final project, Group 3, on the floor at the 29th NUS SoC STePS on 11 Nov 2026. The model registry, evals and payments are teammates' work." },
+        { label: "Team", body: "Four-person CS3216 final project, Group 3, on the floor at the 29th NUS SoC STePS on 11 Nov 2026. The model registry, evals and payments were teammates' work." },
         { label: "Architecture", body: "React and TypeScript on Vite, FastAPI with async SQLAlchemy, and Supabase for auth, Postgres and private storage." },
       ],
       technologies: ["React", "TypeScript", "FastAPI", "Supabase", "PostgreSQL"],

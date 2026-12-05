@@ -8,11 +8,11 @@ const images = ogImage("contact", "The shortest way in. Contact Maahir Garg.");
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Maahir Garg via email, GitHub, or LinkedIn. AI engineer and NUS student based in Singapore.",
+    "Get in touch with Maahir Garg via email, GitHub, or LinkedIn. Final-year NUS Computer Science student based in Singapore.",
   alternates: { canonical: absoluteUrl("/contact") },
   openGraph: {
     title: "Contact · Maahir Garg",
-    description: "Email, GitHub, and LinkedIn for Maahir Garg, AI Engineer in Singapore.",
+    description: "Email, GitHub, and LinkedIn for Maahir Garg, an NUS student in Singapore.",
     url: absoluteUrl("/contact"),
     type: "website",
     siteName: "Maahir Garg",

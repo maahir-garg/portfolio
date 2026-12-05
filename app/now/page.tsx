@@ -6,7 +6,7 @@ import { absoluteUrl, ogImage } from "@/lib/site";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 const description =
-  "What Maahir Garg is building, teaching, learning, and doing off-screen right now.";
+  "What Maahir Garg is working on and doing off-screen right now, in a short note he updates every so often.";
 
 const images = ogImage("now", "What I'm on, for now. What Maahir Garg is doing at the moment.");
 
